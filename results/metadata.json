@@ -1,0 +1,23 @@
+{
+  "seeds": 10,
+  "rounds": 1000,
+  "tasks": [
+    "linear",
+    "nonlinear",
+    "sparse",
+    "nonstationary"
+  ],
+  "agents": [
+    "Random",
+    "UCB",
+    "Linear-eps",
+    "EvolutionOnly",
+    "RSE-onlineOnly",
+    "RSE-noOnline",
+    "RSE-noRepair",
+    "RSE"
+  ],
+  "common_random_numbers": true,
+  "python": "3.13.14",
+  "numpy": "2.5.5"
+}
